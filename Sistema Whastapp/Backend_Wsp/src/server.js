@@ -7,6 +7,7 @@ import authRoutes from "./routes/auth.routes.js";
 import userRoutes from "./routes/user.routes.js";
 import dashboardRoutes from "./routes/dashboard.routes.js";
 import companyRoutes from "./routes/company.routes.js";
+
 // Swagger
 import { specs, swaggerUi } from "./config/swagger.js";
 
